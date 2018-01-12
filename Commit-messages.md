@@ -1,5 +1,3 @@
-## Commit messages
-
 - Separate subject from body with a blank line
 - Use the imperative mood in the subject line
 - Wrap the body at 72 characters
