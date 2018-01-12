@@ -1,6 +1,6 @@
 ## Branches:
 - `master` = Default branch (development in git-flow), is automatically deployed to dev stage.
-- `deploy/production`, 'deploy/beta`, `deploy/<stage>` - Automatically deployed, should be only ff to previsous stage or master branch
+- `deploy/production`, `deploy/beta`, `deploy/<stage>` - Automatically deployed, should be only ff to previsous stage or master branch
 - `hotfix/<name>` - For critical hotfixes, should be merged to all stages. 
 - `pr/<name>` - For branches that should end in PR (feature branches), should be merged into master. Don't be afraid to use longer descriptive names with hypes like `pr/impleenting-this-fucking-boring-feature`, if the branch is to address specific issue, append issue number at the end e. g. `pr/new-messaging-32`
 
