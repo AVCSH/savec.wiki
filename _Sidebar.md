@@ -1,3 +1,3 @@
 Development:
-  - [[Branches-&-PR]]
-  - [[Commit-messages]]
+  - [[Branches, PR|Branches, PR]]
+  - [[Commit messages]]
