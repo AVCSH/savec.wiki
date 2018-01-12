@@ -21,7 +21,7 @@
 - After CR (code review) there are typicly two kinds of issues
     - Little issues, mainly typos, code formating. Those should be fixed as fixups into ther original commits, to have clean history, or edited during rebase. The should be no commits like `code style fix` or `fixup typo`
     - Bigger code changes, that usually need new commits, don't be afraid to rebase, swap commits, edit messages, it's your work, you can force-push and make the history clean before is merged.
-- PR need to be `up-to-date` with base branch before merging, do that by rebasing your branch on base branch. Typically `git rebase --interactive --autosquash origin/maste`, **do not use GitHub button `Update branch`**, that will you merge base branch into yours. 
+- PR need to be `up-to-date` with base branch before merging, do that by rebasing your branch on base branch. Typically `git rebase --interactive --autosquash origin/maste`, **do not use GitHub button `Update branch`**, that will just merge base branch into yours. 
 - Merge is done on Github with button, where you need to pass all checks, do not merge and push on your computer.
 - After merge, branch should be deleted (it's you a pointer anyway)
 
