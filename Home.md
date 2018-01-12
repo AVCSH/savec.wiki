@@ -1,1 +1,3 @@
-Welcome to the savec wiki!
+Development:
+  - [[Branches, PR|Branches, PR]]
+  - [[Commit messages]]
