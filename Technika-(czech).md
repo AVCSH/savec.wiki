@@ -23,13 +23,14 @@
     - Vazby na to co vzít
     - Textový popis
 - Accesories
+    - věci co nebudeme rozepisovat typu audio rukojeť canonky, trs u tallyny
 - Umístění
     - Vazby
 
 
 * *Rozměry*
 * *Firmware v.*
-* *VIN*
+* *Sériové číslo*
 * *Typická DMX adresa*
 * *Délka kabelu*
 * *In/Out*
