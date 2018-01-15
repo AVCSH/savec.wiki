@@ -1,8 +1,8 @@
 ## Branches:
 - `master` = Default branch (development in git-flow), is automatically deployed to dev stage.
-- `deploy/production`, `deploy/beta`, `deploy/<stage>` - Automatically deployed, should be only ff to previsous stage or master branch
+- `deploy/production`, `deploy/beta`, `deploy/<stage>` - Automatically deployed, should be only ff to previous stage or master branch
 - `hotfix/<name>` - For critical hotfixes, should be merged to all stages. 
-- `pr/<name>` - For branches that should end in PR (feature branches), should be merged into master. Don't be afraid to use longer descriptive names with hypes like `pr/impleenting-this-fucking-boring-feature`, if the branch is to address specific issue, append issue number at the end e. g. `pr/new-messaging-32`
+- `pr/<name>` - For branches that should end in PR (feature branches), should be merged into master. Don't be afraid to use longer descriptive names with hypes like `pr/impleenting-this-fucking-boring-feature`, if the branch is addressing specific issue, append issue number at the end e. g. `pr/new-messaging-32`
 
 ## PR workflow
 - When implementing new issue, you should create your own `pr/<feature>` branch, and open PR on github after first push. Prefix PR name with `[WIP]` (Work in progress). And assign it to yourself. 
@@ -11,7 +11,7 @@
 - Before review make sure:
     - you have written test for your features
     - your PR is passing on CI
-    - your PR have note explaining what you did.
+    - your PR have note explaining what you have done.
 - When you think you're done, remove the `[WIP]` tag, and ask someone to review, either
     - Ask them personally (FB, Slack, Email, etc.), and when they agree assign them to the PR
     - Prefix PR name with `[RR]` (Review request), someone shoul then go and review your code.
@@ -31,13 +31,13 @@
 - Read everything, tests, migrations, even commit messages
 - Dont be afraid to point out simple or dumb things
 ### For authors:
-- Don't take it personally! Your code is not your child, when somebody critises your code, he doesn't mean to hurt you.
+- Don't take it personally! Your code is not your child, when somebody criticised your code, he doesn't mean to hurt you.
 - Try to think about every comment.
 
 
 ## Merging and fixuping
 - Rebase, rebase, rebase
-- After CR (code review) there are typicly two kinds of issues
+- After CR (code review) there are typically two kinds of issues
     - Little issues, mainly typos, code formating. Those should be fixed as fixups into ther original commits, to have clean history, or edited during rebase. The should be no commits like `code style fix` or `fixup typo`
     - Bigger code changes, that usually need new commits, don't be afraid to rebase, swap commits, edit messages, it's your work, you can force-push and make the history clean before is merged.
 - PR need to be `up-to-date` with base branch before merging, do that by rebasing your branch on base branch. Typically `git rebase --interactive --autosquash origin/maste`, **do not use GitHub button `Update branch`**, that will just merge base branch into yours. 
