@@ -34,10 +34,17 @@
 * VIN
 * Typická DMX adresa
 * Délka kabelu
+* In/Out
+
+
+
+Vazby:
+- Obal - technika
+- Umístění - tabulka umístnění
+- Nested tagy
 
 
 
 
-- Obal
-- Typ
-- 
+#Světla
+#Světla/Parky
