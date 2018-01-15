@@ -1,5 +1,3 @@
-* = Nullabe
-
 - Název
     - Dlouhej název
     - Krátkej název
@@ -29,12 +27,14 @@
     - Vazby
 
 
-* Rozměry
-* Firmware v.
-* VIN
-* Typická DMX adresa
-* Délka kabelu
-* In/Out
+* *Rozměry*
+* *Firmware v.*
+* *VIN*
+* *Typická DMX adresa*
+* *Délka kabelu*
+* *In/Out*
+
+- *Italic* = Json/Nullable
 
 
 
