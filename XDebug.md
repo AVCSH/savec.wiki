@@ -4,6 +4,18 @@ Setting up xdebug in docker can be tricky.
 
 Default port is changed to `9001`, because default `9000` coliding with php-fpm and can sometimes do nasty things.
 
+#### PHPstorm
+1. Change port:
+    `Preferences > Languages & Frameworks > PHP > Debug > Debug port: 9001`
+2. Change server mapping:
+    1. Go to `Preferences > Languages & Frameworks > PHP > Servers`
+    2. Add new server with params:
+        - Name: `Whatever you like`
+        - Host: `docker-dev`
+        - Port: doesn't matter actually
+        - Use path mapping: true
+    3. Map project folder to `/src` as Absolute path on the server
+ 
 
 
 ## Setting custom loopkback address
